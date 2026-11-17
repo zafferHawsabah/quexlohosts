@@ -23,6 +23,10 @@
     {
       "name": "SFHR",
       "url": "https://demo.quexlo.com:2083"
+    },
+    {
+      "name": "kfmc",
+      "url": "https://demo.quexlo.com:2087"
     }
   ]
 }
