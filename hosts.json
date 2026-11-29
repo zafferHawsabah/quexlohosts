@@ -8,10 +8,6 @@
       "name": "Test",
       "url": "https://test.quexlo.com:8443"
     },
-     {
-      "name": "Test2",
-      "url": "http://78.110.9.37:5002"
-    },
     {
       "name": "KAAUH",
       "url": "https://alertapi.kaauh.edu.sa"
@@ -21,8 +17,8 @@
       "url": "https://ens1.jhah.com"
     },
     {
-      "name": "SFHR",
-      "url": "https://demo.quexlo.com:2083"
+      "name": "DSFHR",
+      "url": "https://dsfhr.quexlo.com"
     },
     {
       "name": "kfmc",
